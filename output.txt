@@ -1,0 +1,13 @@
+Database Tables: [('properties',)]
+Total Properties: 50
+
+Sample Data (First 3 records):
+Record 1: (1, 'Saibaba Colony', 'Flat', 1200, 2, 2, 4500000, 'Beautiful 2BHK flat in prime location')
+Record 2: (2, 'RS Puram', 'Flat', 1500, 3, 2, 6500000, 'Spacious 3BHK apartment with modern amenities')
+Record 3: (3, 'Gandhipuram', 'Flat', 800, 1, 1, 2800000, 'Cozy 1BHK flat near commercial area')
+
+Unique Locations: 49
+Property Types: 1
+Price Range: Min = 2800000, Max = 7500000, Avg = 4572000
+
+Database check completed successfully!

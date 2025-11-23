@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\subav\Desktop\Hunter Properties\ml\train.py", line 53, in <module>
+    model = train_model(data)
+  File "C:\Users\subav\Desktop\Hunter Properties\ml\train.py", line 32, in train_model
+    model = lgb.train(params, train_data, valid_sets=[val_data], early_stopping_rounds=10)
+TypeError: train() got an unexpected keyword argument 'early_stopping_rounds'

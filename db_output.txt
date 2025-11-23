@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\subav\Desktop\Hunter Properties\db_info.py", line 11, in check_database
+    print("\U0001f4ca Database Tables:", tables)
+  File "C:\Users\subav\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\subav\Desktop\Hunter Properties\db_info.py", line 46, in <module>
+    check_database()
+  File "C:\Users\subav\Desktop\Hunter Properties\db_info.py", line 43, in check_database
+    print(f"\u274c Error checking database: {e}")
+  File "C:\Users\subav\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>

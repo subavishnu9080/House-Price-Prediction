@@ -1,0 +1,12 @@
+Training until validation scores don't improve for 10 rounds
+Traceback (most recent call last):
+Early stopping, best iteration is:
+[12]	valid_0's l1: 545000
+MAE: 545000.00
+RMSE: 762642.83
+R2: 0.49
+  File "C:\Users\subav\Desktop\Hunter Properties\ml\train_final.py", line 54, in <module>
+    joblib.dump(model, '../models/price_model.joblib')
+  File "C:\Users\subav\Desktop\Hunter Properties\data\.venv\lib\site-packages\joblib\numpy_pickle.py", line 599, in dump
+    with open(filename, "wb") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '../models/price_model.joblib'
